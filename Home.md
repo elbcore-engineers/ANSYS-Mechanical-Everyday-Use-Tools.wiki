@@ -13,7 +13,7 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 
 <img width="500" height="300" alt="Buttons_Ueberblick_01" src="https://github.com/user-attachments/assets/dff0f3ed-2acf-476a-a4f8-b4ca227591f4" />
 
-### Button Überblick
+### Überblick
 ...
 
 ### Installation
