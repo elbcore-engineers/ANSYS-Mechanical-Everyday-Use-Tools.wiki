@@ -10,20 +10,20 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 ## Kurzübersicht
 
 ### Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
-- Aktuelle Version: "elbcore_standardizer_v-03"
-- Beschreibung: Automatisiert Grundeinstellungen, die vor oder nach jeder FE-Simulation standardmäßig getätigt werden.
-- Vollständig einsetzbar: Static Structural, Transient Structural
-- Eingeschränkt einsetzbar (nur Post Processing Mode): Harmonic Response
+- **Aktuelle Version**: "elbcore_standardizer_v-03".
+- **Beschreibung**: Automatisiert Grundeinstellungen, die vor oder nach jeder FE-Simulation standardmäßig getätigt werden.
+- **Vollständig einsetzbar**: Static Structural, Transient Structural.
+- **Eingeschränkt einsetzbar** (nur Post Processing Mode): Harmonic Response.
 
 ### Reaction Generator <img width="30" height="30" alt="image_reaction_generator" src="https://github.com/user-attachments/assets/82298cfb-311d-497c-8b9b-8911727601c1" />
-- Aktuelle Version: "reaction_generator_v0-3"
-- Beschreibung: Legt automatisiert Probes für alle Randbedingungen, Kontakten, Balken und Joints an und gruppiert diese nach Typen.
-- Vollständig einsetzbar: Static Structural, Transient Structural, Harmonic Response
+- **Aktuelle Version:** "reaction_generator_v0-3"
+- **Beschreibung:** Legt automatisiert Probes für alle Randbedingungen, Kontakte, Balken und Joints an und gruppiert diese nach Typen.
+- **Vollständig einsetzbar:** Static Structural, Transient Structural, Harmonic Response.
 
 ### Reaction Exporter <img width="30" height="30" alt="image_reaction_exporter" src="https://github.com/user-attachments/assets/7b6ef56a-bfb2-45f3-b6dc-5498e03497cf" />
-- Aktuelle Version: "reaction_exporter_v0-3"
-- Beschreibung: Legt automatisiert Probes für alle Randbedingungen, Kontakten, Balken und Joints an und gruppiert diese nach Typen.
-- Vollständig einsetzbar: Static Structural, Transient Structural, Harmonic Response
+- **Aktuelle Version:** "reaction_exporter_v0-3".
+- **Beschreibung:** Exportiert Kraft- und Momentenreaktionen für alle Randbedingungen, Kontakte, Balken und Joints als gemeinsame csv-Datei, die als Probe angelegt sind (z.B. durch Reaction Generator).
+- **Vollständig einsetzbar:** Static Structural, Transient Structural, Harmonic Response.
 
 
 ## Installation
