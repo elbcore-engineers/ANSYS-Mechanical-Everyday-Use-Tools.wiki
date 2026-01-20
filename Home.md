@@ -31,13 +31,13 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 ### True 235 Painter <img width="30" height="30" alt="true_S235_painter" src="https://github.com/user-attachments/assets/8f88ce48-f5dd-45c2-b2c4-7d3480d0a02a" />
 - **Aktuelle Version:** "true_S235_painter_v0-3".
 - **Beschreibung:** Erlaubt es die Farbskalar der Konturplots für eine Ergebnisgrößen schnell anzupassen (z. B. alle Mises-Spannungen auf 235 N/mm² skalieren).
-- **Vollständig einsetzbar:** Alle Analyseverfahren, Solution Combination
+- **Vollständig einsetzbar:** Alle Analyseverfahren, Solution Combination.
 
 ### Pretension Setter <img width="30" height="30" alt="pretension_setter" src="https://github.com/user-attachments/assets/67aef9ed-eb3d-4820-a720-abcd1acfaa07" />
 - **Aktuelle Version:** "pretension_setter_v0-3".
 - **Beschreibung:** Erlaubt es Balkenvorspannungen schnell nach VDI zu berechnen und automatisiert aufzubringen.
-- **Vollständig einsetzbar:** Static Structural, Transient Structural
-- **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren
+- **Vollständig einsetzbar:** Static Structural, Transient Structural.
+- **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren.
 
 ## Installation
 In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie sich Buttons installieren und verwenden lassen.
@@ -71,5 +71,5 @@ In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie si
 
 
 ### 6. Schritt: Button ausführen:
-- Button ausführen
+- Button ausführen.
 - <img width="400" height="80" alt="Buttons_Installation_07" src="https://github.com/user-attachments/assets/7342c477-27de-46d7-93da-4a8a9298383f" />
