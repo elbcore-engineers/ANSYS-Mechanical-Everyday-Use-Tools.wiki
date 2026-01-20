@@ -70,17 +70,6 @@ In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie si
 - <img width="300" height="150" alt="Buttons_Installation_06" src="https://github.com/user-attachments/assets/669d894e-01a3-4339-81b5-64d786e1681c" />
 
 
-### 4. Schritt: Button ausführen:
+### 6. Schritt: Button ausführen:
 - Button ausführen
 - <img width="400" height="80" alt="Buttons_Installation_07" src="https://github.com/user-attachments/assets/7342c477-27de-46d7-93da-4a8a9298383f" />
-
-
-
-## Button 1
-...
-
-## Button 2
-...
-
-## Button 3
-...
