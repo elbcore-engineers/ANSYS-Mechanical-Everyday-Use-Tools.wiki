@@ -33,6 +33,12 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Beschreibung:** Erlaubt es die Farbskalar der Konturplots für eine Ergebnisgrößen schnell anzupassen (z. B. alle Mises-Spannungen auf 235 N/mm² skalieren).
 - **Vollständig einsetzbar:** Alle Analyseverfahren, Solution Combination
 
+### Pretension Setter <img width="30" height="30" alt="pretension_setter" src="https://github.com/user-attachments/assets/67aef9ed-eb3d-4820-a720-abcd1acfaa07" />
+- **Aktuelle Version:** "pretension_setter_v0-3".
+- **Beschreibung:** Erlaubt es Balkenvorspannungen schnell nach VDI zu berechnen und automatisiert aufzubringen.
+- **Vollständig einsetzbar:** Static Structural, Transient Structural
+- **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren
+
 ## Installation
 ...
 
