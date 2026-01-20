@@ -1,11 +1,14 @@
 # Mechanical Buttons
+> [Buttons hier herunterladen](https://github.com/elbcore-engineers/ANSYS-Mechanical-Everyday-Use-Tools/archive/refs/heads/main.zip)
+
+## Was sind Button?
 Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende Aufgaben direkt aus der grafischen Oberfläche heraus per Python-Skripting zu **automatisieren**:
-- Diese Buttons können im Menüs platziert werden und führen beim Anklicken Python-Code aus, der auf das Mechanical-Modell, die Geometrie, Netze, Lastfälle oder Ergebnisse zugreift. 
+- Diese Buttons können im Menüs platziert werden und führen beim Anklicken **Python-Code** aus, der auf das Mechanical-Modell zugreift. 
 - Der Anwender muss zur Verwendung über **keine Programmierkenntnisse** verfügen.
-- Buttons können auch im **Read Only-Modus** ausgeführt werden, solange das Skript weder Modelländerungen noch das Erstellen von Ausgabeergebnissen beinhaltet (Ergebnisse müsen bereits angelegt sein).
+- Buttons können auch im **Read Only-Modus** ausgeführt werden, solange das Skript weder Modelländerungen noch das Erstellen von Ausgabeergebnissen beinhaltet.
 
 
-<img width="400" height="200" alt="Buttons_Ueberblick_01" src="https://github.com/user-attachments/assets/dff0f3ed-2acf-476a-a4f8-b4ca227591f4" />
+<img width="300" height="200" alt="Buttons_Ueberblick_01" src="https://github.com/user-attachments/assets/dff0f3ed-2acf-476a-a4f8-b4ca227591f4" />
 
 ## Kurzübersicht
 
@@ -22,7 +25,7 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 
 ### Reaction Exporter <img width="30" height="30" alt="image_reaction_exporter" src="https://github.com/user-attachments/assets/7b6ef56a-bfb2-45f3-b6dc-5498e03497cf" />
 - **Aktuelle Version:** "reaction_exporter_v0-3".
-- **Beschreibung:** Exportiert Kraft- und Momentenreaktionen für alle Randbedingungen, Kontakte, Balken und Joints als gemeinsame csv-Datei, die als Probe angelegt sind (z.B. durch Reaction Generator).
+- **Beschreibung:** Exportiert Kraft- und Momentenreaktionen für alle Randbedingungen, Kontakte, Balken und Joints, die als Probe angelegt sind, als gemeinsame csv-Datei.
 - **Vollständig einsetzbar:** Static Structural, Transient Structural, Harmonic Response.
 
 
