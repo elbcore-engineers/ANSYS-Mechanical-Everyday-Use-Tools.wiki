@@ -28,6 +28,10 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Beschreibung:** Exportiert Kraft- und Momentenreaktionen für alle Randbedingungen, Kontakte, Balken und Joints, die als Probe angelegt sind, als gemeinsame csv-Datei.
 - **Vollständig einsetzbar:** Static Structural, Transient Structural, Harmonic Response.
 
+### True 235 Painter <img width="30" height="30" alt="true_S235_painter" src="https://github.com/user-attachments/assets/8f88ce48-f5dd-45c2-b2c4-7d3480d0a02a" />
+- **Aktuelle Version:** "true_S235_painter_v0-3".
+- **Beschreibung:** Erlaubt es die Farbskalar der Konturplots für eine Ergebnisgrößen schnell anzupassen (z. B. alle Mises-Spannungen auf 235 N/mm² skalieren).
+- **Vollständig einsetzbar:** Alle Analyseverfahren, Solution Combination
 
 ## Installation
 ...
