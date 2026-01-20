@@ -40,13 +40,22 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren.
 
 ## Button: Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
+
 ### Motivation
-...
+- Viele Abläufe beim Aufbau eines FE-Modells werden standardmäßig gleich ausgeführt.
+- Der Button soll diese Ablaufprozesse **verschnellern ** und **vereinheitlichen**.
+
 ### Verwendung
+- Der Button wird standardmäßig im **Post Processing Mode** ausgeführt - Es werden keine Änderungen am Modell vorgenommen.
+- Einstellungen können durch Switches aktiviert oder deaktiviert werden. Die Vorauswahl entspricht den normalerweise gewünschten Einstellungen.
+
+### Pre Processing Einstellungen
 ...
-### Funktion 1
+
+### Solver Einstellungen
 ...
-### Funktion 2
+
+### Post Processing Einstellungen
 ...
 
 ## Installation
