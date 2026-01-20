@@ -1,7 +1,7 @@
 # Mechanical Buttons
 > :file_folder: [Buttons hier herunterladen](https://github.com/elbcore-engineers/ANSYS-Mechanical-Everyday-Use-Tools/archive/refs/heads/main.zip)
 
-## Was sind Button?
+## Was sind Buttons?
 Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende Aufgaben direkt aus der grafischen Oberfläche heraus per Python-Skripting zu **automatisieren**:
 - Diese Buttons können im Menüs platziert werden und führen beim Anklicken **Python-Code** aus, der auf das Mechanical-Modell zugreift. 
 - Der Anwender muss zur Verwendung über **keine Programmierkenntnisse** verfügen.
