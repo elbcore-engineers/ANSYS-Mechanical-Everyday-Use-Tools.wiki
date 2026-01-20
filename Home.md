@@ -39,6 +39,16 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Vollständig einsetzbar:** Static Structural, Transient Structural.
 - **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren.
 
+## Button: Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
+### Motivation
+...
+### Verwendung
+...
+### Funktion 1
+...
+### Funktion 2
+...
+
 ## Installation
 In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie sich Buttons installieren und verwenden lassen.
 
