@@ -93,3 +93,10 @@ In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie si
 ### 6. Schritt: Button ausführen:
 - Button ausführen.
 - <img width="400" height="80" alt="Buttons_Installation_07" src="https://github.com/user-attachments/assets/7342c477-27de-46d7-93da-4a8a9298383f" />
+
+
+# 1D FEM Beam Simulator
+> :chart_with_downwards_trend: [1D Beam Simulator](https://fembeam1d-vlueddemann.streamlit.app/)
+- Der 1D FEM Beam Simulator ist ein kleiner Browserbasierter Balkenrechner, um schnelle Abschätzungen vornehmen zu können.
+- Solange keine Linienlasten aufgebracht werden, stimmen die Ergebnisse mit der analytischen Bernoulli-Balken-Gleichung überein.
+<img width="600" height="280" alt="1D_FEM_Beam_Ueberblick_01" src="https://github.com/user-attachments/assets/70540b09-75ba-440c-9deb-4c40ccf37759" />
