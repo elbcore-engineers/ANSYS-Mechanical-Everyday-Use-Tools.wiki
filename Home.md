@@ -1,7 +1,7 @@
-# Mechanical Buttons
+# 1 Mechanical Buttons
 > :file_folder: [Buttons hier herunterladen](https://github.com/elbcore-engineers/ANSYS-Mechanical-Everyday-Use-Tools/archive/refs/heads/main.zip)
 
-## Was sind Buttons?
+## 1.1 Was sind Buttons?
 Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende Aufgaben direkt aus der grafischen Oberfläche heraus per Python-Skripting zu **automatisieren**:
 - Diese Buttons können im Menüs platziert werden und führen beim Anklicken **Python-Code** aus, der auf das Mechanical-Modell zugreift. 
 - Der Anwender muss zur Verwendung über **keine Programmierkenntnisse** verfügen.
@@ -11,7 +11,7 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 
 <img width="300" height="200" alt="Buttons_Ueberblick_01" src="https://github.com/user-attachments/assets/dff0f3ed-2acf-476a-a4f8-b4ca227591f4" />
 
-## Kurzübersicht
+## 1.2 Kurzübersicht
 
 ### Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
 - **Aktuelle Version**: "elbcore_standardizer_v-03".
@@ -40,7 +40,7 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Vollständig einsetzbar:** Static Structural, Transient Structural.
 - **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren.
 
-## Button: Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
+## 1.3 Button: Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
 
 ### Motivation
 - Viele Abläufe beim Aufbau eines FE-Modells werden standardmäßig gleich ausgeführt.
@@ -59,7 +59,7 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 ### Post Processing Einstellungen
 ...
 
-## Installation
+## 1.4 Installation
 In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie sich Buttons installieren und verwenden lassen.
 
 ### 1. Schritt: Buttons herunterladen:
@@ -95,7 +95,7 @@ In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie si
 - <img width="400" height="80" alt="Buttons_Installation_07" src="https://github.com/user-attachments/assets/7342c477-27de-46d7-93da-4a8a9298383f" />
 
 
-# 1D FEM Beam Simulator
+# 2 1D FEM Beam Simulator
 > :chart_with_downwards_trend: [1D Beam Simulator](https://fembeam1d-vlueddemann.streamlit.app/)
 - Der 1D FEM Beam Simulator ist ein kleiner Browserbasierter Balkenrechner, um schnelle Abschätzungen vornehmen zu können.
 - Solange keine Linienlasten aufgebracht werden, stimmen die Ergebnisse mit der analytischen Bernoulli-Balken-Gleichung überein.
