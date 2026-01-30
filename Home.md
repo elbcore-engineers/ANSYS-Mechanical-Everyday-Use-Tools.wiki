@@ -20,12 +20,12 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Eingeschränkt einsetzbar** (nur Post Processing Mode): Harmonic Response.
 
 ### Reaction Generator <img width="30" height="30" alt="image_reaction_generator" src="https://github.com/user-attachments/assets/82298cfb-311d-497c-8b9b-8911727601c1" />
-- **Aktuelle Version:** "reaction_generator_v0-3"
+- **Aktuelle Version:** "reaction_generator_v0-4"
 - **Beschreibung:** Legt automatisiert Ergebnisse für alle Randbedingungen, Kontakte, Balken und Joints an und gruppiert diese nach Typen.
 - **Vollständig einsetzbar:** Static Structural, Transient Structural, Harmonic Response.
 
 ### Reaction Exporter <img width="30" height="30" alt="image_reaction_exporter" src="https://github.com/user-attachments/assets/7b6ef56a-bfb2-45f3-b6dc-5498e03497cf" />
-- **Aktuelle Version:** "reaction_exporter_v0-3".
+- **Aktuelle Version:** "reaction_exporter_v0-4".
 - **Beschreibung:** Exportiert Kraft- und Momentenreaktionen für alle Randbedingungen, Kontakte, Balken und Joints, die als Probe angelegt sind, als gemeinsame csv-Datei.
 - **Vollständig einsetzbar:** Static Structural, Transient Structural, Harmonic Response.
 
