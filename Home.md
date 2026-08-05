@@ -49,10 +49,9 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 ## 1.3 Button: Elbcore Standardizer <img width="30" height="30" alt="eurcode_bolts_image" src="https://github.com/user-attachments/assets/df01642c-4a3b-41ab-bfc5-1c343047d68a" />
 
 ### Motivation
-- Besonders bei Modellen mit vielen Schraubverbindungen ist es häufig schwer die Übersicht zugehalten.
-- Eine interaktive, tabellarische Übersicht über die Reaktionslasten und Auslastungen ist daher goldwert.
-- Dieses Tool gliedert die Kennwerte der Schraubverbindungen nach Analysen übersichtlich für alle Zeitschritte.
-- Ein direkter Export als csv ist möglich.
+- Die Auswertung von Schraubverbindungen ist ein Standardprozess.
+- Dieses bietet eine interaktive, tabellarische Übersicht über die Reaktionslasten und Auslastungen nach Eurocode.
+- Die Kennwerte der Schraubverbindungen werden nach Analysen für alle Zeitschritt gegliedert und können als CSV exportiert werden.
 
 ### Verwendung
 - 
@@ -62,7 +61,7 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 
 ### Motivation
 - Viele Abläufe beim Aufbau eines FE-Modells werden standardmäßig gleich ausgeführt.
-- Der Button soll diese Ablaufprozesse **verschnellern ** und **vereinheitlichen**.
+- Der Button soll diese Ablaufprozesse **verschnellern** und **vereinheitlichen**.
 
 ### Verwendung
 - Der Button wird standardmäßig im **Post Processing Mode** ausgeführt - Es werden keine Änderungen am Modell vorgenommen.
