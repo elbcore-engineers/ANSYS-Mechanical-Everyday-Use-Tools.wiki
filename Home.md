@@ -45,7 +45,20 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - **Vollständig einsetzbar:** Static Structural, Transient Structural.
 - **Eingeschränkt einsetzbar** (Kennwerte einlesen): Alle Analyseverfahren.
 
-## 1.3 Button: Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
+---
+## 1.3 Button: Elbcore Standardizer <img width="30" height="30" alt="eurcode_bolts_image" src="https://github.com/user-attachments/assets/df01642c-4a3b-41ab-bfc5-1c343047d68a" />
+
+### Motivation
+- Besonders bei Modellen mit vielen Schraubverbindungen ist es häufig schwer die Übersicht zugehalten.
+- Eine interaktive, tabellarische Übersicht über die Reaktionslasten und Auslastungen ist daher goldwert.
+- Dieses Tool gliedert die Kennwerte der Schraubverbindungen nach Analysen übersichtlich für alle Zeitschritte.
+- Ein direkter Export als csv ist möglich.
+
+### Verwendung
+- 
+
+---
+## 1.4 Button: Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
 
 ### Motivation
 - Viele Abläufe beim Aufbau eines FE-Modells werden standardmäßig gleich ausgeführt.
@@ -55,16 +68,8 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 - Der Button wird standardmäßig im **Post Processing Mode** ausgeführt - Es werden keine Änderungen am Modell vorgenommen.
 - Einstellungen können durch Switches aktiviert oder deaktiviert werden. Die Vorauswahl entspricht den normalerweise gewünschten Einstellungen.
 
-### Pre Processing Einstellungen
-...
-
-### Solver Einstellungen
-...
-
-### Post Processing Einstellungen
-...
-
-## 1.4 Installation
+---
+## 1.5 Installation
 In folgendem Abschnitt wird anhand des Elbcore Standardizer demonstriert, wie sich Buttons installieren und verwenden lassen.
 
 ### 1. Schritt: Buttons herunterladen:
