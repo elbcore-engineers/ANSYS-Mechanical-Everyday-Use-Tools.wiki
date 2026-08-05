@@ -13,6 +13,11 @@ Ansys Mechanical bietet mit Buttons eine einfache Möglichkeit, wiederkehrende A
 
 ## 1.2 Kurzübersicht
 
+### Eurocode Bolts  <img width="780" height="726" alt="eurcode_bolts_image" src="https://github.com/user-attachments/assets/df01642c-4a3b-41ab-bfc5-1c343047d68a" />
+- **Aktuelle Version**: "eurcode_bolts_v0-2".
+- **Beschreibung**: Tabellarische Übersicht und Export von Kräften/Momenten sowie Eurocode-Auslastungen für Schrauben.
+- **Vollständig einsetzbar**: Joints/Beam-Connections in Static Structural, Transient Structural.
+
 ### Elbcore Standardizer <img width="30" height="30" alt="elbcore_standardizer" src="https://github.com/user-attachments/assets/e5dc5c86-0409-4266-af8e-0589873b214f" />
 - **Aktuelle Version**: "elbcore_standardizer_v-03".
 - **Beschreibung**: Automatisiert Grundeinstellungen, die vor oder nach jeder FE-Simulation standardmäßig getätigt werden.
